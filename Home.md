@@ -1,1 +1,1 @@
-[Backend](https://github.com/lanit-tercom-school/studit/wiki/Backend)
+[Old backend info](https://github.com/lanit-tercom-school/studit/wiki/Backend)
