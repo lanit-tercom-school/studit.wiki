@@ -7,8 +7,10 @@
   * handler.go - Custom HTTP Handler for parsing graphql request and variables.
 * helpers
   * helpers.go - Some utils for logging and making requests to other microservices.
-* mutations
-* objects
-* queries
+* mutations - There are GraphQL [Mutations](https://graphql.org/learn/queries/#mutations)
+* objects - There are models and GraphQL [Object types](https://graphql.org/learn/schema/#object-types-and-fields)
+* queries - There are GraphQL [Queries](https://graphql.org/learn/queries/)
 * root
+  * mutations.go - Here we defined all our GraphQL mutations (Like routers in Beego)
+  * queries.go - Here we defined all our GraphQL queries (Like routers in Beego)
 * main.go - Standard entry point of the golang app. Here we launch our custom HTTP Handler (handler.go).
