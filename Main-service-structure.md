@@ -1,6 +1,6 @@
 ## Introduction
 Main-service in StudIT project is the facade for few microservices. It was for making improving backend flexibility.
-We used [Golang GraphQL library](https://github.com/graphql-go/graphql) as an implementation of [GraphQL technology](https://graphql.org/learn/). Fronted **must ** communicate only with main-service!
+We used [Golang GraphQL library](https://github.com/graphql-go/graphql) as an implementation of [GraphQL technology](https://graphql.org/learn/). Fronted **must** communicate only with main-service!
 
 ## Sructure
 * conf
