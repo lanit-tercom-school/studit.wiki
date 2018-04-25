@@ -1,8 +1,7 @@
-1. Открыть папку, где лежит проект. И от туда запустить командную строку (cmd)
-2. Ввести `npm instal -g @angular/cli`
-3. После завершения процессов, перейти в папку frontend с помощью команды `cd frontend`
+1. Открыть папку, где лежит проект /frontend. И от туда запустить командную строку (cmd)
+2. Ввести `npm instal -g @angular/cli` (Если раньше вы такую команду не вводили)
 4. Ввести команду `ng generate component название компоненты -module название модуля-module\название модуля.module`
 5. Найти в папке app (C:\Repos\studit\frontend\src\app) папку с названием вашей компоненты и перенести ее в папку нужного модуля > components ( например C:\Repos\studit\frontend\src\app\app-module\components)
-6. В папке модуля (например C:\Repos\studit\frontend\src\app\app-module) открыть файл название модуля.ts
+6. В папке модуля (например C:\Repos\studit\frontend\src\app\app-module) открыть файл `название модуля.ts`
 7. Найти последнюю строчку, начинающуюся с import и поменять `import { TechnologiesComponent } from '../technologies/technologies.component';` на `import { TechnologiesComponent } from './components/technologies/technologies.component';`
 
